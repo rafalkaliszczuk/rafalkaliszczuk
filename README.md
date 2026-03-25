@@ -1,12 +1,17 @@
 ## `Hi there, I'm Rafał👋`
 
-Data Engineer at [Capgemini](https://www.capgemini.com/) with over 2 years of expertise in developing and maintaining data warehouses, implementing ETL solutions, and crafting analytical models. I am continuously seeking opportunities for learning and professional development in a data-related field, so feel free to reach out for collaboration, discussions, or mentoring! <br>
+Data Engineer at [Capgemini](https://www.capgemini.com/) with over 2 years of expertise in developing and maintaining data warehouses, implementing ETL solutions, and crafting analytical models. I am continuously seeking opportunities for learning and professional development in a data-related field, so feel free to reach out for collaboration, discussions, or mentoring!
+
+> 🌐 **[Check out my portfolio →](https://rafalkaliszczuk.dev)**
+
+### `Currently working on`
+- 🔨 Building my portfolio website with Astro
 
 ### `Recent projects`
-- [Shiny app analysing COVID-19 death-related data](https://rkali.shinyapps.io/covid-deaths-shiny-app/)
-- [Simple python ETL](https://github.com/rafalkaliszczuk/python-simple-etl)
-- [Spam classification](https://github.com/rafalkaliszczuk/spam-classification/blob/main/spam-classification.ipynb)
-- [Databricks EDA](https://databricks-prod-cloudfront.cloud.databricks.com/public/4027ec902e239c93eaaa8714f173bcfc/7692830869965228/2723792914030853/6165466587622133/latest.html)
+- [Shiny app analysing COVID-19 death-related data](https://rkali.shinyapps.io/covid-deaths-shiny-app/) — interactive R Shiny dashboard with death statistics
+- [Simple Python ETL](https://github.com/rafalkaliszczuk/python-simple-etl) — end-to-end ETL pipeline example in Python
+- [Spam classification](https://github.com/rafalkaliszczuk/spam-classification/blob/main/spam-classification.ipynb) — decision tree, random forest & naïve Bayes comparison
+- [sklearn + Flask + Docker](https://github.com/rafalkaliszczuk/sklearn-flask-docker) — deploying an ML model as a REST API in a container
 
 ### `Tech stack` <br>
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -25,6 +30,10 @@ Data Engineer at [Capgemini](https://www.capgemini.com/) with over 2 years of ex
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+### `GitHub stats`
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rafalkaliszczuk&show_icons=true&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rafalkaliszczuk&layout=compact&hide_border=true)
 
 ### `Certifications`
 - [Microsoft Certified: Azure Data Engineer Associate](https://learn.microsoft.com/en-us/users/kaliszczukrafal-5647/credentials/5f7d76150d4f4abd?ref=https%3A%2F%2Fwww.linkedin.com%2F)
