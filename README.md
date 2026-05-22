@@ -1,8 +1,8 @@
 # Hi there, I'm Rafał 👋
  
-Data Engineer with 4+ years of experience building data warehouses and infrastructure. I've worked across the full stack — from raw ingestion and warehouse modeling to BI tooling and IaC.
+Data Engineer with 4+ years of experience building data warehouses and infrastructure. I've worked across the full stack - from raw ingestion and warehouse modeling to BI tooling and IaC.
  
-Currently at Booksy, where I design and maintain the data platform powering a global beauty marketplace. My day-to-day involves dbt models, Airflow DAGs, BigQuery, and Terraform — with a focus on reliability, observability, and making data easy to use for the people who depend on it.
+Currently at Booksy, where I design and maintain the data platform powering a global beauty marketplace. My day-to-day involves dbt models, Airflow DAGs, BigQuery, and Terraform - with a focus on reliability, observability, and making data easy to use for the people who depend on it.
  
 On the side, I love building tools and automations which make your daily work easier.
  
